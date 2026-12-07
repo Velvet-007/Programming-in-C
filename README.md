@@ -10,6 +10,14 @@ Batch: 2026-30 | Credits: 4
 
 Course Coordinator: Dr. Monali Gulhane
 
+## Student Information
+
+Name: Bhoomika G
+
+Year: 1st Year | Division: D
+
+PRN: 26070521201
+
 ## About the repository
 
 C source codes, practical programs, course materials and sample outputs.
